@@ -2,6 +2,18 @@ xv6 is a re-implementation of Dennis Ritchie's and Ken Thompson's Unix
 Version 6 (v6).  xv6 loosely follows the structure and style of v6,
 but is implemented for a modern RISC-V multiprocessor using ANSI C.
 
+Module 2: CPU Scheduling
+  - Priority Aging: "waittime" system call is used for aging.
+  - Priority scheduling: "setpriority" system call changes a process
+    priority.
+  - Lottery scheduling: "settickets" system call gives a process more
+    or fewer tickets.
+
+Module 5: Synchronization
+  - Counting semaphores: sem_open, sem_wait, sem_post.
+  - Barrier Synchronization using barrier_init and barrier_wait.
+  - Producer-consumer example program.
+
 ACKNOWLEDGMENTS
 
 xv6 is inspired by John Lions's Commentary on UNIX 6th Edition (Peer
